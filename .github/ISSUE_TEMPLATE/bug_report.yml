@@ -1,0 +1,26 @@
+name: Bug Report / گزارش مشکل
+description: Report a UI issue, bank SMS parsing mismatch, or crash in Varizban Trial APK
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App Version / نسخه برنامه
+      placeholder: "e.g. v1.9.2 (Build 12)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Phone Model & Android Version / مدل گوشی و نسخه اندروید
+      placeholder: "e.g. Xiaomi HyperOS / Android 14"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / شرح مشکل
+      description: Please mask any personal account numbers or balances before posting.
+    validations:
+      required: true

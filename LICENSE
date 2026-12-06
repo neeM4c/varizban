@@ -1,0 +1,23 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+Copyright (c) 2026 Nima Nouri (Varizban / واریزبان).
+
+This repository is published strictly for product demonstration, release
+distribution (3-SMS Free Trial APK), and issue reporting.
+
+1. Closed-Source & Proprietary:
+   The Varizban Android application, its source code, UI/UX assets, parsing
+   engines, and compiled binaries are proprietary intellectual property.
+   They are NOT open-source.
+
+2. Trial & Commercial License:
+   - Official APK builds provided in GitHub Releases include a free evaluation
+     quota (3 processed deposit notifications) for testing purposes.
+   - Continued commercial or personal use beyond the free trial requires a
+     valid paid subscription (6-month, 1-year, or lifetime license) purchased
+     through the official application or authorized distribution channels
+     (e.g., Cafe Bazaar).
+
+3. Restrictions:
+   You may NOT decompile, reverse-engineer, redistribute, modify, or resell
+   the application or any part of its binaries without prior written consent
+   from the copyright holder.
