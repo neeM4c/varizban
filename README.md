@@ -19,11 +19,11 @@
 
 ---
 
-## Notice: Proprietary Trial Showcase / توجه: نسخه آزمایشی تجاری (غیرمتن‌باز)
+## Free Trial / نسخه آزمایشی (۳ پیامک هدیه رایگان)
 
-> **English:** Varizban is a **commercial, closed-source** Android application. This repository serves exclusively as the official showcase, visual preview, and **3-SMS Free Trial APK** download hub. Unlimited usage (6-month, 1-year, and lifetime plans) is activated inside the app.
+> **English:** Download the APK and test Varizban with **3 free deposit announcements** before activating an unlimited plan (6-month, 1-year, or lifetime).
 >
-> **فارسی:** اپلیکیشن **واریزبان** یک محصول تجاری و **غیرمتن‌باز (Proprietary)** است و سورس‌کد آن در این مخزن منتشر نمی‌شود. این صفحه صرفاً برای **معرفی رسمی، مشاهده تصاویر واقعی برنامه و دانلود نسخه تستی رایگان (شامل ۳ پیامک واریزی هدیه)** ایجاد شده است؛ برای استفاده نامحدود پس از تست، اشتراک ۶ ماهه، ۱ ساله یا دائمی از داخل برنامه قابل تهیه است.
+> **فارسی:** می‌توانید نسخه تستی را دانلود کرده و با **۳ پیامک واریزی هدیه رایگان** عملکرد برنامه را به صورت کامل روی گوشی خود تست کنید.
 
 ---
 
@@ -46,25 +46,30 @@ Bank SMS / Notification  ──▶  Local Dynamic Parser  ──▶  Balance Red
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <img src="docs/screenshots/filter-rules.jpg" width="210" alt="Filter & Per-Bank Rules" /><br />
-      <strong>Per-Bank Filter Rules</strong><br />
-      <sub>قوانین اختصاصی هر بانک و بخش‌های جمع‌شونده</sub>
+    <td align="center" width="20%">
+      <img src="docs/screenshots/dashboard.jpg" width="180" alt="Dashboard" /><br />
+      <strong>Dashboard</strong><br />
+      <sub>داشبورد و وضعیت پایش</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="docs/screenshots/manual-review.jpg" width="210" alt="Manual Review Queue" /><br />
-      <strong>Manual Review Queue</strong><br />
-      <sub>صف بررسی دستی پیامک‌های نیازمند تأیید</sub>
+    <td align="center" width="20%">
+      <img src="docs/screenshots/filter-rules.jpg" width="180" alt="Filter & Per-Bank Rules" /><br />
+      <strong>Filter Rules</strong><br />
+      <sub>قوانین اختصاصی هر بانک</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="docs/screenshots/bale-settings.jpg" width="210" alt="Bale Bot Settings" /><br />
+    <td align="center" width="20%">
+      <img src="docs/screenshots/manual-review.jpg" width="180" alt="Manual Review Queue" /><br />
+      <strong>Manual Review</strong><br />
+      <sub>صف بررسی دستی پیامک‌ها</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="docs/screenshots/bale-settings.jpg" width="180" alt="Bale Bot Settings" /><br />
       <strong>Bale Bot Setup</strong><br />
-      <sub>اتصال رمزنگاری‌شده به ربات و گروه بله</sub>
+      <sub>اتصال رمزنگاری‌شده به بله</sub>
     </td>
-    <td align="center" width="25%">
-      <img src="docs/screenshots/general-settings.jpg" width="210" alt="General Settings & Font Slider" /><br />
-      <strong>General & Font Scale</strong><br />
-      <sub>اسلایدر گرافیکی ۶ مرحله‌ای فونت و قفل بیومتریک</sub>
+    <td align="center" width="20%">
+      <img src="docs/screenshots/general-settings.jpg" width="180" alt="General Settings & Font Slider" /><br />
+      <strong>Font & Security</strong><br />
+      <sub>تنظیمات کلی و اسلایدر فونت</sub>
     </td>
   </tr>
 </table>
