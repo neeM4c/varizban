@@ -99,8 +99,12 @@ Bank SMS / Notification  ──▶  Local Dynamic Parser  ──▶  Balance Red
 
 ---
 
-## Contact & Support / پشتیبانی و ارتباط
+## Contact, Support & Donate / پشتیبانی و حمایت مالی
 
 - **Telegram / تلگرام:** [@neeMac](https://t.me/neeMac)
 - **Bug Reports / گزارش خطا:** [Open an Issue](https://github.com/neeM4c/varizban/issues/new/choose)
-- **License / مجوز:** Proprietary Commercial Software — See [LICENSE](LICENSE).
+- **Donate (USDT — BEP20 / شبکه بایننس اسمارت چین):**
+  ```text
+  0x9212739D586dA664E89857561a7aF9A163E610dA
+  ```
+- **License / مجوز:** See [LICENSE](LICENSE).
